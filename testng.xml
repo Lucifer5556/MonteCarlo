@@ -1,0 +1,10 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Cucumber Test Suite">
+  <test name="MonteCarlo Test">
+    <classes>
+      <class name="testrunner.ForgotPasswordRunner" />
+      <class name="testrunner.LoginTestRunner" />
+      <class name="testrunner.UserRegistrationrunner" />
+    </classes>
+  </test>
+</suite>
